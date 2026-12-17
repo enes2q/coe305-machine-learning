@@ -12,7 +12,7 @@ The two practical projects I did for Machine Learning (COE305) in the Fall 2026 
 | 2 | Spambase | Feature selection |
 | 3 | Spambase | PCA and its effect on different models |
 | 4 | Wholesale Customers | K-Means clustering (with log transform) |
-| 5 | Spambase | Decision tree vs. Random Forest, AdaBoost, Gradient Boosting and XGBoost |
+| 5 | Spambase | Decision tree vs. Random Forest, AdaBoost and XGBoost |
 
 - A single decision tree reaches about 91% accuracy but is not stable; K=5 or K=10 gives a more reliable estimate than K=3.
 - Feature selection and PCA mostly did not improve accuracy on Spambase, and PCA hurt the tree models.
@@ -37,6 +37,6 @@ Some things I learned: extra depth did not help on small tabular data, sigmoid n
 ## Run
 
 ```bash
-pip install numpy pandas matplotlib seaborn scikit-learn xgboost tensorflow openpyxl xlrd jupyter
+pip install -r requirements.txt
 jupyter notebook
 ```
